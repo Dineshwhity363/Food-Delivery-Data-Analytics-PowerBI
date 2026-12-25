@@ -1,0 +1,101 @@
+Restaurant_ID,Restaurant_Name,City,Cuisine,Rating
+R001,Golden Cafe 001,Hyderabad,North Indian,4.2
+R002,Foodie Bistro 002,Delhi,Biryani,3.2
+R003,Urban House 003,Jaipur,Chinese,4.9
+R004,Urban House 004,Pune,Biryani,4.0
+R005,Tasty Cafe 005,Jaipur,North Indian,3.4
+R006,Royal Kitchen 006,Pune,Burgers,4.6
+R007,Green Corner 007,Chennai,South Indian,4.7
+R008,Spice Kitchen 008,Hyderabad,Chinese,3.8
+R009,Street Cafe 009,Chennai,Burgers,4.7
+R010,Royal House 010,Kolkata,Desserts,4.9
+R011,Tasty Corner 011,Jaipur,Desserts,4.4
+R012,Royal House 012,Hyderabad,North Indian,5.0
+R013,Royal House 013,Kolkata,Healthy,4.6
+R014,Street Hub 014,Kolkata,Burgers,4.3
+R015,Royal Bistro 015,Jaipur,South Indian,4.8
+R016,Street Kitchen 016,Chennai,Pizza,4.4
+R017,Spice Express 017,Delhi,South Indian,4.0
+R018,Foodie Bistro 018,Delhi,Desserts,3.5
+R019,Spice Kitchen 019,Hyderabad,Healthy,4.7
+R020,Royal House 020,Jaipur,Burgers,3.6
+R021,Tasty Kitchen 021,Mumbai,Desserts,3.9
+R022,Foodie House 022,Jaipur,Healthy,4.6
+R023,Street House 023,Jaipur,Healthy,3.8
+R024,Street Kitchen 024,Chennai,Desserts,3.9
+R025,Spice House 025,Pune,Biryani,4.4
+R026,Street Treats 026,Delhi,North Indian,4.7
+R027,Street Treats 027,Jaipur,Burgers,4.5
+R028,Urban House 028,Mumbai,North Indian,3.8
+R029,Tasty Treats 029,Chennai,North Indian,4.8
+R030,Street Hub 030,Kolkata,South Indian,3.7
+R031,Foodie Express 031,Chennai,Desserts,3.6
+R032,Foodie Treats 032,Chennai,Desserts,3.3
+R033,Urban Bistro 033,Jaipur,Chinese,4.9
+R034,Spice Kitchen 034,Kolkata,Healthy,4.9
+R035,Royal Hub 035,Hyderabad,South Indian,3.9
+R036,Green Corner 036,Kolkata,Biryani,3.7
+R037,Green Cafe 037,Jaipur,Chinese,3.4
+R038,Tasty Treats 038,Mumbai,Biryani,3.6
+R039,Tasty Treats 039,Hyderabad,Chinese,4.1
+R040,Green House 040,Delhi,Healthy,4.2
+R041,Golden Cafe 041,Kolkata,North Indian,4.1
+R042,Spice Corner 042,Hyderabad,North Indian,4.4
+R043,Foodie Cafe 043,Hyderabad,Pizza,4.4
+R044,Royal Kitchen 044,Pune,Biryani,4.6
+R045,Spice Treats 045,Jaipur,South Indian,4.3
+R046,Foodie Corner 046,Mumbai,Pizza,4.4
+R047,Spice Corner 047,Kolkata,Desserts,4.9
+R048,Green Kitchen 048,Bengaluru,Pizza,3.6
+R049,Street Express 049,Delhi,Biryani,4.6
+R050,Foodie Cafe 050,Jaipur,Chinese,5.0
+R051,Urban Hub 051,Hyderabad,South Indian,3.9
+R052,Golden Cafe 052,Pune,Chinese,3.5
+R053,Tasty Kitchen 053,Delhi,Healthy,4.5
+R054,Royal Kitchen 054,Hyderabad,Burgers,4.3
+R055,Tasty Bistro 055,Delhi,South Indian,4.6
+R056,Green Express 056,Hyderabad,South Indian,4.6
+R057,Royal Corner 057,Kolkata,South Indian,3.8
+R058,Foodie Treats 058,Delhi,Burgers,3.7
+R059,Street Kitchen 059,Chennai,Burgers,4.0
+R060,Foodie Kitchen 060,Delhi,Desserts,4.8
+R061,Urban Corner 061,Pune,Pizza,3.2
+R062,Green Bistro 062,Jaipur,North Indian,3.7
+R063,Foodie Treats 063,Chennai,South Indian,3.5
+R064,Spice House 064,Mumbai,Biryani,4.8
+R065,Golden House 065,Mumbai,Desserts,4.4
+R066,Urban Hub 066,Bengaluru,Healthy,4.5
+R067,Spice House 067,Chennai,North Indian,3.5
+R068,Tasty House 068,Mumbai,Pizza,3.9
+R069,Street Corner 069,Kolkata,Burgers,3.2
+R070,Urban Kitchen 070,Chennai,North Indian,4.5
+R071,Urban Treats 071,Chennai,Pizza,4.6
+R072,Tasty House 072,Pune,Healthy,3.9
+R073,Spice Bistro 073,Hyderabad,Biryani,3.4
+R074,Golden Cafe 074,Hyderabad,Pizza,4.4
+R075,Green Kitchen 075,Hyderabad,South Indian,3.3
+R076,Golden House 076,Pune,Biryani,4.5
+R077,Green Express 077,Kolkata,Chinese,3.5
+R078,Foodie Cafe 078,Mumbai,South Indian,3.5
+R079,Spice Bistro 079,Chennai,Pizza,4.4
+R080,Tasty House 080,Mumbai,Healthy,4.9
+R081,Green Hub 081,Mumbai,South Indian,3.7
+R082,Urban Express 082,Delhi,Healthy,4.0
+R083,Tasty Hub 083,Delhi,Burgers,4.9
+R084,Royal Kitchen 084,Delhi,Biryani,4.6
+R085,Golden Cafe 085,Delhi,Chinese,4.4
+R086,Green Bistro 086,Jaipur,Healthy,3.8
+R087,Tasty Bistro 087,Chennai,Chinese,4.4
+R088,Urban Cafe 088,Hyderabad,Biryani,3.7
+R089,Urban House 089,Bengaluru,North Indian,4.7
+R090,Golden Express 090,Bengaluru,Pizza,4.2
+R091,Street Hub 091,Delhi,Desserts,3.6
+R092,Tasty Hub 092,Jaipur,South Indian,3.9
+R093,Spice Express 093,Hyderabad,Chinese,4.0
+R094,Royal Hub 094,Jaipur,Burgers,3.3
+R095,Street Express 095,Chennai,Pizza,3.9
+R096,Spice Express 096,Delhi,Desserts,4.0
+R097,Street Kitchen 097,Bengaluru,Burgers,3.4
+R098,Tasty Cafe 098,Hyderabad,Desserts,4.4
+R099,Green House 099,Pune,Desserts,5.0
+R100,Foodie Corner 100,Delhi,Burgers,4.1
