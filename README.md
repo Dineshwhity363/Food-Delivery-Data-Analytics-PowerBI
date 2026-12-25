@@ -86,5 +86,6 @@ Food-Delivery-Data-Analytics-PowerBI
 ## Author
 
 **Dineshkumar T**
-LinkedIn: [linkedin.com/in/dineshkumar-t-353a79128](https://www.linkedin.com/in/dineshkumar-t-353a79128)
-GitHub: [github.com/Dineshwhity363](https://github.com/Dineshwhity363)
+
+- LinkedIn: [linkedin.com/in/dineshkumar-t-353a79128](https://www.linkedin.com/in/dineshkumar-t-353a79128)
+- GitHub: [github.com/Dineshwhity363](https://github.com/Dineshwhity363)
